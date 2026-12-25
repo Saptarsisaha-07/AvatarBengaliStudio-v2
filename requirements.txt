@@ -1,0 +1,28 @@
+# Core pipeline & orchestrator
+pyyaml>=6.0.0
+python-dotenv>=1.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+httpx>=0.27.0
+
+# Web Studio UI
+gradio>=4.0.0
+
+# Stage 1: PDF / text extraction & Gemini Vision OCR
+PyMuPDF>=1.24.0
+
+# Stage 5: Cloud TTS (Gemini 2.5 Flash TTS & ElevenLabs v3) + Local IndicParler-TTS
+soundfile>=0.12.0
+scipy>=1.10.0
+torch>=2.0.0
+transformers>=4.35.0
+# For local IndicParler-TTS, install parler-tts separately:
+# pip install git+https://github.com/huggingface/parler-tts.git
+
+# Stage 6: Audio stitching, pitch/speed offsets & EBU R128 loudness mastering
+librosa>=0.10.0
+pyloudnorm>=0.1.1
+
+# Testing
+pytest>=7.0.0

@@ -1,0 +1,97 @@
+# Avatar TTS Bengali Model Registry Configuration
+# Layer 5 — Gemini 2.5 Flash TTS, ElevenLabs v3 & IndicParler-TTS (AI4Bharat)
+
+models:
+  # ---------------------------------------------------------------------------
+  # Google Gemini 2.5 Flash TTS (Natural-language acting & emotion direction)
+  # ---------------------------------------------------------------------------
+  - id: "gemini_tts_flash"
+    name: "Gemini 2.5 Flash TTS (Google)"
+    type: "api"
+    provider: "google_gemini"
+    adapter_class: "GeminiTTSAdapter"
+    api_model: "gemini-2.5-flash-preview-tts"
+    enabled: true
+    auth_key_env: "GEMINI_API_KEY"
+    voice: "Kore"
+    voices:
+      - "Kore"
+      - "Aoede"
+      - "Puck"
+      - "Charon"
+      - "Fenrir"
+      - "Leda"
+      - "Orus"
+      - "Zephyr"
+    gender: "Controllable"
+    locale: "bn"
+    region: "Global"
+    sample_rate: 24000
+    cost_per_million_chars: 0.00
+    description: "Google Gemini 2.5 Flash TTS: expressive Bengali storytelling and multi-character tone driven by natural-language acting & emotion direction."
+    default_params:
+      description: "Warm, expressive Bengali storytelling voice at a natural narrative pace."
+
+  # ---------------------------------------------------------------------------
+  # ElevenLabs v3 (Dramatic emotion, audio tags & chunk continuity)
+  # ---------------------------------------------------------------------------
+  - id: "elevenlabs_v3"
+    name: "ElevenLabs v3 (Expressive)"
+    type: "api"
+    provider: "elevenlabs"
+    adapter_class: "ElevenLabsAdapter"
+    api_model: "eleven_v3"
+    enabled: true
+    auth_key_env: "ELEVENLABS_API_KEY"
+    voice: "JBFqnCBsd6RMkjVDRZzb"
+    voices:
+      - "JBFqnCBsd6RMkjVDRZzb"
+      - "EXAVITQu4vr4xnSDxMaL"
+      - "cgSgspJ2msm6clMCkdW9"
+      - "Xb7hH8MSUJpSbSDYk0k2"
+      - "TX3LPaxmHKxFdv7VOQHJ"
+      - "FhOnCtjmaAIRIS1Dg2bk"
+      - "CwhRBWXzGAHq8TQ4Fs17"
+      - "IKne3meq5aSn9XLyUdCD"
+    voice_labels:
+      JBFqnCBsd6RMkjVDRZzb: "George — Warm Storyteller (Male)"
+      EXAVITQu4vr4xnSDxMaL: "Sarah — Mature & Confident (Female)"
+      cgSgspJ2msm6clMCkdW9: "Jessica — Playful & Bright (Female)"
+      Xb7hH8MSUJpSbSDYk0k2: "Alice — Clear & Engaging (Female)"
+      TX3LPaxmHKxFdv7VOQHJ: "Liam — Young & Energetic (Male)"
+      FhOnCtjmaAIRIS1Dg2bk: "Biju S — Bengali Friend (Male)"
+      CwhRBWXzGAHq8TQ4Fs17: "Roger — Laid-Back & Resonant (Male)"
+      IKne3meq5aSn9XLyUdCD: "Charlie — Deep & Energetic (Male)"
+    gender: "Controllable"
+    locale: "bn"
+    region: "Global"
+    sample_rate: 44100
+    cost_per_million_chars: 0.00
+    description: "ElevenLabs v3: dramatic emotion, inline audio tags ([whispers], [sighs], [laughs]), and previous_text/next_text chunk continuity."
+    default_params:
+      stability: 1.0
+      similarity_boost: 0.85
+      style: 0.0
+      use_speaker_boost: true
+      language_code: "bn"
+      output_format: "mp3_44100_128"
+
+  # ---------------------------------------------------------------------------
+  # AI4Bharat IndicParler-TTS (Local CPU/GPU neural synthesis)
+  # ---------------------------------------------------------------------------
+  - id: "indic_parler_bengali"
+    name: "IndicParler-TTS Bengali (AI4Bharat)"
+    type: "local"
+    provider: "ai4bharat"
+    adapter_class: "IndicParlerAdapter"
+    enabled: true
+    checkpoint: "ai4bharat/indic-parler-tts"
+    device: "cpu" # Set to 'cuda' if GPU is available
+    gender: "Controllable"
+    locale: "bn"
+    region: "Indic / Bengali"
+    sample_rate: 44100
+    cost_per_million_chars: 0.00
+    description: "AI4Bharat IndicParler-TTS: controllable local Indic speech synthesis with voice style, emotion, gender, and pace via natural-language descriptions."
+    default_params:
+      description: "Aditi speaks in Bengali with Narration emotion, at a clear, moderate pace. The recording is of very high quality with no background noise."

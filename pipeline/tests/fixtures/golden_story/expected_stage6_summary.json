@@ -1,0 +1,23 @@
+{
+  "timeline": {
+    "sample_rate": 24000,
+    "complete": true,
+    "chunk_count": 7,
+    "speakers_in_order": [
+      "narrator",
+      "narrator",
+      "মিতা",
+      "narrator",
+      "বাবা",
+      "narrator",
+      "রাহুল"
+    ]
+  },
+  "report": {
+    "complete": true,
+    "chunks_skipped_count": 0,
+    "chunks_in_manifest": 7,
+    "chunks_stitched": 7,
+    "speakers": ["narrator", "মিতা", "বাবা", "রাহুল"]
+  }
+}

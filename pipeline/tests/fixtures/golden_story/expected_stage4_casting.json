@@ -1,0 +1,41 @@
+{
+  "voices": {
+    "narrator": {
+      "voice_id": "aditi",
+      "speaker": "Aditi",
+      "gender": "female",
+      "gender_known": true,
+      "seed": 993163324
+    },
+    "বাবা": {
+      "voice_id": "arjun",
+      "speaker": "Arjun",
+      "gender": "male",
+      "gender_known": true,
+      "seed": 1220103793
+    },
+    "রাহুল": {
+      "voice_id": "tapan",
+      "speaker": "Tapan",
+      "gender": "male",
+      "gender_known": true,
+      "seed": 211207806
+    },
+    "মিতা": {
+      "voice_id": "riya",
+      "speaker": "Riya",
+      "gender": "female",
+      "gender_known": true,
+      "seed": 797949207
+    }
+  },
+  "diagnostic_summary": {
+    "voices_needed": 4,
+    "voices_assigned": 4,
+    "distinct_voice_recipes": 4,
+    "clash_pairs": 0,
+    "unknown_gender_characters": [],
+    "total_chunks": 7,
+    "unique_cache_keys": 7
+  }
+}

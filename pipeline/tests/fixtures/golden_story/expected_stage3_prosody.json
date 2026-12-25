@@ -1,0 +1,109 @@
+{
+  "chunks": [
+    {
+      "index": 0,
+      "segment_id": 0,
+      "sub_index": 0,
+      "sub_count": 1,
+      "speaker": "narrator",
+      "emotion": "neutral",
+      "text": "বাইরে তখন প্রচণ্ড বৃষ্টি পড়ছিল।",
+      "tts_text": "বাইরে তখন প্রচণ্ড বৃষ্টি পড়ছিল।",
+      "pause_after_ms": 500,
+      "pause_reason": "sentence_end",
+      "pace": "moderate"
+    },
+    {
+      "index": 1,
+      "segment_id": 1,
+      "sub_index": 0,
+      "sub_count": 1,
+      "speaker": "narrator",
+      "emotion": "neutral",
+      "text": "মিতা বলল,",
+      "tts_text": "মিতা বলল,",
+      "pause_after_ms": 250,
+      "pause_reason": "lead_in",
+      "pace": "moderate"
+    },
+    {
+      "index": 2,
+      "segment_id": 2,
+      "sub_index": 0,
+      "sub_count": 1,
+      "speaker": "মিতা",
+      "emotion": "fear",
+      "text": "বাবা, ট্রেন কি আজ আসবে…?",
+      "tts_text": "বাবা, ট্রেন কি আজ আসবে…?",
+      "pause_after_ms": 660,
+      "pause_reason": "question",
+      "pace": "fast"
+    },
+    {
+      "index": 3,
+      "segment_id": 3,
+      "sub_index": 0,
+      "sub_count": 1,
+      "speaker": "narrator",
+      "emotion": "neutral",
+      "text": "বাবা বললেন,",
+      "tts_text": "বাবা বললেন,",
+      "pause_after_ms": 250,
+      "pause_reason": "lead_in",
+      "pace": "moderate"
+    },
+    {
+      "index": 4,
+      "segment_id": 4,
+      "sub_index": 0,
+      "sub_count": 1,
+      "speaker": "বাবা",
+      "emotion": "neutral",
+      "text": "চিন্তা কোরো না মা, আমি station-এ খোঁজ নিচ্ছি।",
+      "tts_text": "চিন্তা কোরো না মা, আমি station-এ খোঁজ নিচ্ছি।",
+      "pause_after_ms": 650,
+      "pause_reason": "sentence_end",
+      "pace": "moderate"
+    },
+    {
+      "index": 5,
+      "segment_id": 5,
+      "sub_index": 0,
+      "sub_count": 1,
+      "speaker": "narrator",
+      "emotion": "neutral",
+      "text": "রাহুল হেসে বলল,",
+      "tts_text": "রাহুল হেসে বলল,",
+      "pause_after_ms": 250,
+      "pause_reason": "lead_in",
+      "pace": "moderate"
+    },
+    {
+      "index": 6,
+      "segment_id": 6,
+      "sub_index": 0,
+      "sub_count": 1,
+      "speaker": "রাহুল",
+      "emotion": "joy",
+      "text": "চলো তাহলে আমরা সবাই একসাথে যাই!",
+      "tts_text": "চলো তাহলে আমরা সবাই একসাথে যাই!",
+      "pause_after_ms": 600,
+      "pause_reason": "end_of_text",
+      "pace": "fast"
+    }
+  ],
+  "diagnostic_summary": {
+    "total_chunks": 7,
+    "total_pause_ms": 3160,
+    "pause_reason_counts": {
+      "sentence_end": 2,
+      "lead_in": 3,
+      "question": 1,
+      "end_of_text": 1
+    },
+    "review": {
+      "ellipsis_chunks": [2],
+      "latin_script_chunks": [4]
+    }
+  }
+}

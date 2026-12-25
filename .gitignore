@@ -1,0 +1,35 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Pipeline runtime artifacts & generated outputs
+runs/
+listening_lab/
+stages/05_tts_synthesis/data/
+*.wav
+*.mp3
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.ckpt.jsonl
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

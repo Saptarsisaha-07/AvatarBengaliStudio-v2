@@ -1,0 +1,76 @@
+{
+  "segments": [
+    {
+      "segment_id": 0,
+      "speaker": "narrator",
+      "emotion": "neutral",
+      "text": "বাইরে তখন প্রচণ্ড বৃষ্টি পড়ছিল।",
+      "chunk_id": 0,
+      "low_confidence": false
+    },
+    {
+      "segment_id": 1,
+      "speaker": "narrator",
+      "emotion": "neutral",
+      "text": "মিতা বলল,",
+      "chunk_id": 0,
+      "low_confidence": false
+    },
+    {
+      "segment_id": 2,
+      "speaker": "মিতা",
+      "emotion": "fear",
+      "text": "বাবা, ট্রেন কি আজ আসবে…?",
+      "chunk_id": 0,
+      "low_confidence": false
+    },
+    {
+      "segment_id": 3,
+      "speaker": "narrator",
+      "emotion": "neutral",
+      "text": "বাবা বললেন,",
+      "chunk_id": 0,
+      "low_confidence": false
+    },
+    {
+      "segment_id": 4,
+      "speaker": "বাবা",
+      "emotion": "neutral",
+      "text": "চিন্তা কোরো না মা, আমি station-এ খোঁজ নিচ্ছি।",
+      "chunk_id": 0,
+      "low_confidence": false
+    },
+    {
+      "segment_id": 5,
+      "speaker": "narrator",
+      "emotion": "neutral",
+      "text": "রাহুল হেসে বলল,",
+      "chunk_id": 0,
+      "low_confidence": false
+    },
+    {
+      "segment_id": 6,
+      "speaker": "রাহুল",
+      "emotion": "joy",
+      "text": "চলো তাহলে আমরা সবাই একসাথে যাই!",
+      "chunk_id": 0,
+      "low_confidence": false
+    }
+  ],
+  "character_registry": [
+    "মিতা",
+    "বাবা",
+    "রাহুল"
+  ],
+  "character_genders": {
+    "মিতা": "female",
+    "বাবা": "male",
+    "রাহুল": "male"
+  },
+  "diagnostic_summary": {
+    "total_segments": 7,
+    "unique_characters": 3,
+    "low_confidence_count": 0,
+    "json_parse_failures": 0
+  }
+}

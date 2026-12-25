@@ -1,0 +1,25 @@
+layers:
+  layer1:
+    path: "stages/01_extraction"
+    python: null
+  layer2:
+    path: "stages/02_attribution"
+    python: null
+  layer3:
+    path: "stages/03_prosody"
+    python: null
+  layer4:
+    path: "stages/04_voice_casting"
+    python: null
+  layer5:
+    path: "stages/05_tts_synthesis"
+    python: null
+    default_model_id: "gemini_tts_flash"
+  layer6:
+    path: "stages/06_audio_stitching"
+    python: null
+
+defaults:
+  runs_dir: "runs"
+  model_id: "gemini_tts_flash"
+
